@@ -1,0 +1,20 @@
+workflows:
+  ios-firebase-test:
+    name: Prueba Xcode y Firebase
+    max_build_duration: 30
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+    scripts:
+      - name: Resolver paquetes de Firebase (SPM)
+        script: |
+          xcodebuild -resolvePackageDependencies \
+            -project T2_Averlyn_Waldir_Chulluncuy_Santos.xcodeproj \
+            -scheme T2_Averlyn_Waldir_Chulluncuy_Santos
+      - name: Compilar en Simulador iOS sin firma
+        script: |
+          xcodebuild build \
+            -project T2_Averlyn_Waldir_Chulluncuy_Santos.xcodeproj \
+            -scheme T2_Averlyn_Waldir_Chulluncuy_Santos \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO
