@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="spl-vc-scene">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Splash View Controller-->
+        <scene sceneID="spl-scene-id">
+            <objects>
+                <viewController id="spl-vc-scene" customClass="SplashViewController" customModule="T2_Averlyn_Waldir_Chulluncuy_Santos" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="spl-view-id">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="nba_logo" translatesAutoresizingMaskIntoConstraints="NO" id="spl-logo-img">
+                                <rect key="frame" x="131.66666666666666" y="316" width="130" height="220"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="130" id="spl-w"/>
+                                    <constraint firstAttribute="height" constant="220" id="spl-h"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Desarrollado por Averlyn&#10;2026" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="spl-footer-lbl">
+                                <rect key="frame" x="24" y="758" width="345" height="36"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <color key="textColor" white="0.14999999999999999" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="spl-safe-area"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="spl-logo-img" firstAttribute="centerX" secondItem="spl-view-id" secondAttribute="centerX" id="spl-cx"/>
+                            <constraint firstItem="spl-logo-img" firstAttribute="centerY" secondItem="spl-view-id" secondAttribute="centerY" id="spl-cy"/>
+                            <constraint firstItem="spl-footer-lbl" firstAttribute="leading" secondItem="spl-safe-area" secondAttribute="leading" constant="24" id="spl-f-lead"/>
+                            <constraint firstItem="spl-safe-area" firstAttribute="trailing" secondItem="spl-footer-lbl" secondAttribute="trailing" constant="24" id="spl-f-trail"/>
+                            <constraint firstItem="spl-safe-area" firstAttribute="bottom" secondItem="spl-footer-lbl" secondAttribute="bottom" constant="24" id="spl-f-bot"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="footerLabel" destination="spl-footer-lbl" id="spl-out-footer"/>
+                        <outlet property="logoImageView" destination="spl-logo-img" id="spl-out-logo"/>
+                        <segue destination="lgn-vc-scene" kind="presentation" identifier="goToLogin" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="spl-to-login"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="spl-first-resp" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-650" y="100"/>
+        </scene>
+        <!--Login View Controller-->
+        <scene sceneID="lgn-scene-id">
+            <objects>
+                <viewController storyboardIdentifier="loginView" id="lgn-vc-scene" customClass="LoginViewController" customModule="T2_Averlyn_Waldir_Chulluncuy_Santos" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="lgn-view-id">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="nba_logo" translatesAutoresizingMaskIntoConstraints="NO" id="lgn-logo-img">
+                                <rect key="frame" x="136.66666666666666" y="104" width="120" height="165"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="120" id="lgn-logo-w"/>
+                                    <constraint firstAttribute="height" constant="165" id="lgn-logo-h"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Correo" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lgn-lbl-email">
+                                <rect key="frame" x="32" y="301" width="329" height="19.333333333333314"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="lgn-tf-email">
+                                <rect key="frame" x="32" y="328.33333333333331" width="329" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="lgn-tf-email-h"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" keyboardType="emailAddress" textContentType="email"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Contraseña" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lgn-lbl-pwd">
+                                <rect key="frame" x="32" y="390.33333333333331" width="329" height="19.333333333333314"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="lgn-tf-pwd">
+                                <rect key="frame" x="32" y="417.66666666666669" width="329" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="lgn-tf-pwd-h"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" secureTextEntry="YES" textContentType="password"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lgn-btn-login">
+                                <rect key="frame" x="32" y="497.66666666666669" width="329" height="48"/>
+                                <color key="backgroundColor" red="0.78431372549019607" green="0.062745098039215685" blue="0.1803921568627451" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="lgn-btn-login-h"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                <state key="normal" title="Ingresar">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <connections>
+                                    <action selector="loginAction:" destination="lgn-vc-scene" eventType="touchUpInside" id="lgn-act-login"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lgn-btn-reg">
+                                <rect key="frame" x="32" y="563.66666666666663" width="329" height="48"/>
+                                <color key="backgroundColor" red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="lgn-btn-reg-h"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                <state key="normal" title="Registrar">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <connections>
+                                    <action selector="registerAction:" destination="lgn-vc-scene" eventType="touchUpInside" id="lgn-act-reg"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lgn-btn-forgot">
+                                <rect key="frame" x="32" y="631.66666666666663" width="329" height="36"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="36" id="lgn-btn-forgot-h"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <state key="normal" title="¿Olvidaste tu contraseña? Aquí">
+                                    <color key="titleColor" red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </state>
+                                <connections>
+                                    <action selector="forgotPasswordAction:" destination="lgn-vc-scene" eventType="touchUpInside" id="lgn-act-forgot"/>
+                                </connections>
+                            </button>
+                            <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="lgn-spinner">
+                                <rect key="frame" x="178" y="407.66666666666669" width="37" height="37"/>
+                                <color key="color" red="0.78431372549019607" green="0.062745098039215685" blue="0.1803921568627451" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </activityIndicatorView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="lgn-safe-area"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="lgn-logo-img" firstAttribute="top" secondItem="lgn-safe-area" secondAttribute="top" constant="45" id="c-lgn-logo-top"/>
+                            <constraint firstItem="lgn-logo-img" firstAttribute="centerX" secondItem="lgn-view-id" secondAttribute="centerX" id="c-lgn-logo-cx"/>
+                            <constraint firstItem="lgn-lbl-email" firstAttribute="top" secondItem="lgn-logo-img" secondAttribute="bottom" constant="32" id="c-lgn-le-top"/>
+                            <constraint firstItem="lgn-lbl-email" firstAttribute="leading" secondItem="lgn-safe-area" secondAttribute="leading" constant="32" id="c-lgn-le-lead"/>
+                            <constraint firstItem="lgn-safe-area" firstAttribute="trailing" secondItem="lgn-lbl-email" secondAttribute="trailing" constant="32" id="c-lgn-le-trail"/>
+                            <constraint firstItem="lgn-tf-email" firstAttribute="top" secondItem="lgn-lbl-email" secondAttribute="bottom" constant="8" id="c-lgn-te-top"/>
+                            <constraint firstItem="lgn-tf-email" firstAttribute="leading" secondItem="lgn-safe-area" secondAttribute="leading" constant="32" id="c-lgn-te-lead"/>
+                            <constraint firstItem="lgn-safe-area" firstAttribute="trailing" secondItem="lgn-tf-email" secondAttribute="trailing" constant="32" id="c-lgn-te-trail"/>
+                            <constraint firstItem="lgn-lbl-pwd" firstAttribute="top" secondItem="lgn-tf-email" secondAttribute="bottom" constant="18" id="c-lgn-lp-top"/>
+                            <constraint firstItem="lgn-lbl-pwd" firstAttribute="leading" secondItem="lgn-safe-area" secondAttribute="leading" constant="32" id="c-lgn-lp-lead"/>
+                            <constraint firstItem="lgn-safe-area" firstAttribute="trailing" secondItem="lgn-lbl-pwd" secondAttribute="trailing" constant="32" id="c-lgn-lp-trail"/>
+                            <constraint firstItem="lgn-tf-pwd" firstAttribute="top" secondItem="lgn-lbl-pwd" secondAttribute="bottom" constant="8" id="c-lgn-tp-top"/>
+                            <constraint firstItem="lgn-tf-pwd" firstAttribute="leading" secondItem="lgn-safe-area" secondAttribute="leading" constant="32" id="c-lgn-tp-lead"/>
+                            <constraint firstItem="lgn-safe-area" firstAttribute="trailing" secondItem="lgn-tf-pwd" secondAttribute="trailing" constant="32" id="c-lgn-tp-trail"/>
+                            <constraint firstItem="lgn-btn-login" firstAttribute="top" secondItem="lgn-tf-pwd" secondAttribute="bottom" constant="36" id="c-lgn-bl-top"/>
+                            <constraint firstItem="lgn-btn-login" firstAttribute="leading" secondItem="lgn-safe-area" secondAttribute="leading" constant="32" id="c-lgn-bl-lead"/>
+                            <constraint firstItem="lgn-safe-area" firstAttribute="trailing" secondItem="lgn-btn-login" secondAttribute="trailing" constant="32" id="c-lgn-bl-trail"/>
+                            <constraint firstItem="lgn-btn-reg" firstAttribute="top" secondItem="lgn-btn-login" secondAttribute="bottom" constant="18" id="c-lgn-br-top"/>
+                            <constraint firstItem="lgn-btn-reg" firstAttribute="leading" secondItem="lgn-safe-area" secondAttribute="leading" constant="32" id="c-lgn-br-lead"/>
+                            <constraint firstItem="lgn-safe-area" firstAttribute="trailing" secondItem="lgn-btn-reg" secondAttribute="trailing" constant="32" id="c-lgn-br-trail"/>
+                            <constraint firstItem="lgn-btn-forgot" firstAttribute="top" secondItem="lgn-btn-reg" secondAttribute="bottom" constant="20" id="c-lgn-bf-top"/>
+                            <constraint firstItem="lgn-btn-forgot" firstAttribute="leading" secondItem="lgn-safe-area" secondAttribute="leading" constant="32" id="c-lgn-bf-lead"/>
+                            <constraint firstItem="lgn-safe-area" firstAttribute="trailing" secondItem="lgn-btn-forgot" secondAttribute="trailing" constant="32" id="c-lgn-bf-trail"/>
+                            <constraint firstItem="lgn-spinner" firstAttribute="centerX" secondItem="lgn-view-id" secondAttribute="centerX" id="c-lgn-sp-cx"/>
+                            <constraint firstItem="lgn-spinner" firstAttribute="centerY" secondItem="lgn-view-id" secondAttribute="centerY" id="c-lgn-sp-cy"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="activityIndicator" destination="lgn-spinner" id="lgn-out-spinner"/>
+                        <outlet property="emailTextField" destination="lgn-tf-email" id="lgn-out-email"/>
+                        <outlet property="forgotPasswordButton" destination="lgn-btn-forgot" id="lgn-out-forgot"/>
+                        <outlet property="loginButton" destination="lgn-btn-login" id="lgn-out-login"/>
+                        <outlet property="logoImageView" destination="lgn-logo-img" id="lgn-out-logo"/>
+                        <outlet property="passwordTextField" destination="lgn-tf-pwd" id="lgn-out-pwd"/>
+                        <outlet property="registerButton" destination="lgn-btn-reg" id="lgn-out-reg"/>
+                        <segue destination="mtc-vc-scene" kind="presentation" identifier="goToMatches" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="lgn-to-matches"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="lgn-first-resp" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="150" y="100"/>
+        </scene>
+        <!--Match List View Controller-->
+        <scene sceneID="mtc-scene-id">
+            <objects>
+                <viewController storyboardIdentifier="matchListView" id="mtc-vc-scene" customClass="MatchListViewController" customModule="T2_Averlyn_Waldir_Chulluncuy_Santos" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="mtc-view-id">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="USA NBA - Pre Season" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mtc-header-lbl">
+                                <rect key="frame" x="16" y="71" width="361" height="21.666666666666671"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
+                                <color key="textColor" white="0.10000000000000001" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mtc-divider">
+                                <rect key="frame" x="0.0" y="104.66666666666667" width="393" height="1"/>
+                                <color key="backgroundColor" systemColor="systemGray5Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="mtc-div-h"/>
+                                </constraints>
+                            </view>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="225" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="mtc-table-view">
+                                <rect key="frame" x="0.0" y="105.66666666666669" width="393" height="712.33333333333326"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" reuseIdentifier="MatchCell" rowHeight="225" id="mtc-cell-proto" customClass="MatchTableViewCell" customModule="T2_Averlyn_Waldir_Chulluncuy_Santos" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="225"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="mtc-cell-proto" id="mtc-cell-cv">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="225"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Neutral location - Etihad Arena." textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cell-loc-lbl">
+                                                    <rect key="frame" x="16" y="14" width="361" height="20"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                    <color key="textColor" white="0.14999999999999999" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="cell-main-row">
+                                                    <rect key="frame" x="20" y="48" width="353" height="161"/>
+                                                    <subviews>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="cell-home-col">
+                                                            <rect key="frame" x="0.0" y="10.666666666666671" width="150.66666666666666" height="140"/>
+                                                            <subviews>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="toronto_raptors" translatesAutoresizingMaskIntoConstraints="NO" id="cell-home-img">
+                                                                    <rect key="frame" x="35.333333333333336" y="0.0" width="80" height="80"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="width" constant="80" id="c-home-w"/>
+                                                                        <constraint firstAttribute="height" constant="80" id="c-home-h"/>
+                                                                    </constraints>
+                                                                </imageView>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Toronto&#10;Raptors" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cell-home-name">
+                                                                    <rect key="frame" x="48.333333333333329" y="88" width="54" height="25"/>
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                    <color key="textColor" white="0.10000000000000001" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="150" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cell-home-score">
+                                                                    <rect key="frame" x="62" y="121" width="27" height="19"/>
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                                    <color key="textColor" white="0.10000000000000001" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                        </stackView>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="VS" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cell-vs-lbl">
+                                                            <rect key="frame" x="158.66666666666666" y="70.666666666666657" width="36" height="19.333333333333329"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="width" constant="36" id="c-vs-w"/>
+                                                            </constraints>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                            <color key="textColor" white="0.14999999999999999" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="cell-away-col">
+                                                            <rect key="frame" x="202.66666666666663" y="10.666666666666671" width="150.33333333333337" height="140"/>
+                                                            <subviews>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="chicago_bulls" translatesAutoresizingMaskIntoConstraints="NO" id="cell-away-img">
+                                                                    <rect key="frame" x="35.333333333333343" y="0.0" width="80" height="80"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="width" constant="80" id="c-away-w"/>
+                                                                        <constraint firstAttribute="height" constant="80" id="c-away-h"/>
+                                                                    </constraints>
+                                                                </imageView>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Chicago&#10;Bulls" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cell-away-name">
+                                                                    <rect key="frame" x="46.666666666666657" y="88" width="57" height="25"/>
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                    <color key="textColor" white="0.10000000000000001" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="123" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cell-away-score">
+                                                                    <rect key="frame" x="62" y="121" width="27" height="19"/>
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                                    <color key="textColor" white="0.10000000000000001" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                        </stackView>
+                                                    </subviews>
+                                                    <constraints>
+                                                        <constraint firstItem="cell-away-col" firstAttribute="width" secondItem="cell-home-col" secondAttribute="width" id="c-col-eq-w"/>
+                                                    </constraints>
+                                                </stackView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="cell-loc-lbl" firstAttribute="top" secondItem="mtc-cell-cv" secondAttribute="top" constant="14" id="c-loc-top"/>
+                                                <constraint firstItem="cell-loc-lbl" firstAttribute="leading" secondItem="mtc-cell-cv" secondAttribute="leading" constant="16" id="c-loc-lead"/>
+                                                <constraint firstAttribute="trailing" secondItem="cell-loc-lbl" secondAttribute="trailing" constant="16" id="c-loc-trail"/>
+                                                <constraint firstItem="cell-main-row" firstAttribute="top" secondItem="cell-loc-lbl" secondAttribute="bottom" constant="14" id="c-row-top"/>
+                                                <constraint firstItem="cell-main-row" firstAttribute="leading" secondItem="mtc-cell-cv" secondAttribute="leading" constant="20" id="c-row-lead"/>
+                                                <constraint firstAttribute="trailing" secondItem="cell-main-row" secondAttribute="trailing" constant="20" id="c-row-trail"/>
+                                                <constraint firstAttribute="bottom" secondItem="cell-main-row" secondAttribute="bottom" constant="16" id="c-row-bot"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="awayLogoImageView" destination="cell-away-img" id="out-away-img"/>
+                                            <outlet property="awayNameLabel" destination="cell-away-name" id="out-away-name"/>
+                                            <outlet property="awayScoreLabel" destination="cell-away-score" id="out-away-score"/>
+                                            <outlet property="homeLogoImageView" destination="cell-home-img" id="out-home-img"/>
+                                            <outlet property="homeNameLabel" destination="cell-home-name" id="out-home-name"/>
+                                            <outlet property="homeScoreLabel" destination="cell-home-score" id="out-home-score"/>
+                                            <outlet property="locationLabel" destination="cell-loc-lbl" id="out-loc-lbl"/>
+                                            <outlet property="vsLabel" destination="cell-vs-lbl" id="out-vs-lbl"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="mtc-safe-area"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="mtc-header-lbl" firstAttribute="top" secondItem="mtc-safe-area" secondAttribute="top" constant="12" id="c-hdr-top"/>
+                            <constraint firstItem="mtc-header-lbl" firstAttribute="leading" secondItem="mtc-safe-area" secondAttribute="leading" constant="16" id="c-hdr-lead"/>
+                            <constraint firstItem="mtc-safe-area" firstAttribute="trailing" secondItem="mtc-header-lbl" secondAttribute="trailing" constant="16" id="c-hdr-trail"/>
+                            <constraint firstItem="mtc-divider" firstAttribute="top" secondItem="mtc-header-lbl" secondAttribute="bottom" constant="12" id="c-div-top"/>
+                            <constraint firstItem="mtc-divider" firstAttribute="leading" secondItem="mtc-view-id" secondAttribute="leading" id="c-div-lead"/>
+                            <constraint firstAttribute="trailing" secondItem="mtc-divider" secondAttribute="trailing" id="c-div-trail"/>
+                            <constraint firstItem="mtc-table-view" firstAttribute="top" secondItem="mtc-divider" secondAttribute="bottom" id="c-tbl-top"/>
+                            <constraint firstItem="mtc-table-view" firstAttribute="leading" secondItem="mtc-safe-area" secondAttribute="leading" id="c-tbl-lead"/>
+                            <constraint firstItem="mtc-safe-area" firstAttribute="trailing" secondItem="mtc-table-view" secondAttribute="trailing" id="c-tbl-trail"/>
+                            <constraint firstItem="mtc-safe-area" firstAttribute="bottom" secondItem="mtc-table-view" secondAttribute="bottom" id="c-tbl-bot"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="headerTitleLabel" destination="mtc-header-lbl" id="out-hdr-lbl"/>
+                        <outlet property="matchesTableView" destination="mtc-table-view" id="out-tbl-view"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="mtc-first-resp" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="950" y="100"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="chicago_bulls" width="100" height="100"/>
+        <image name="nba_logo" width="97" height="220"/>
+        <image name="toronto_raptors" width="100" height="100"/>
+        <systemColor name="systemGray5Color">
+            <color red="0.89803921568627454" green="0.89803921568627454" blue="0.91764705882352937" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

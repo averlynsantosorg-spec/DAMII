@@ -1,0 +1,23 @@
+{
+  "images": [
+    {
+      "filename": "dallas_mavericks.png",
+      "idiom": "universal",
+      "scale": "1x"
+    },
+    {
+      "filename": "dallas_mavericks@2x.png",
+      "idiom": "universal",
+      "scale": "2x"
+    },
+    {
+      "filename": "dallas_mavericks@3x.png",
+      "idiom": "universal",
+      "scale": "3x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

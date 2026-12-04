@@ -1,0 +1,23 @@
+{
+  "images": [
+    {
+      "filename": "orlando_magic.png",
+      "idiom": "universal",
+      "scale": "1x"
+    },
+    {
+      "filename": "orlando_magic@2x.png",
+      "idiom": "universal",
+      "scale": "2x"
+    },
+    {
+      "filename": "orlando_magic@3x.png",
+      "idiom": "universal",
+      "scale": "3x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
