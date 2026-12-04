@@ -17,4 +17,11 @@ workflows:
             -project T2_Averlyn_Waldir_Chulluncuy_Santos.xcodeproj \
             -scheme T2_Averlyn_Waldir_Chulluncuy_Santos \
             -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build/DerivedData \
             CODE_SIGNING_ALLOWED=NO
+      - name: Comprimir .app para probar en simulador online
+        script: |
+          cd build/DerivedData/Build/Products/Debug-iphonesimulator
+          zip -r T2_Averlyn_Waldir_Chulluncuy_Santos.app.zip T2_Averlyn_Waldir_Chulluncuy_Santos.app
+    artifacts:
+      - build/DerivedData/Build/Products/Debug-iphonesimulator/T2_Averlyn_Waldir_Chulluncuy_Santos.app.zip
